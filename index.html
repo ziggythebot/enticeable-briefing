@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enticeable Briefing | Pre-Meeting Intelligence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, system-ui, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            border-bottom: 2px solid #E31A22;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 18px;
+        }
+
+        .section {
+            background: #151515;
+            border-left: 4px solid #E31A22;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+
+        h2 {
+            color: #E31A22;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #fff;
+            font-size: 24px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        h4 {
+            color: #ccc;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .team-member {
+            background: #1a1a1a;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            border-left: 3px solid #E31A22;
+        }
+
+        .team-member h4 {
+            color: #E31A22;
+            margin-top: 0;
+        }
+
+        .profile {
+            color: #aaa;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .highlight {
+            background: #E31A22;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .opportunity {
+            background: #0a2a0a;
+            border-left: 4px solid #70E16F;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .opportunity h4 {
+            color: #70E16F;
+        }
+
+        .confidence {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+
+        .high {
+            background: #70E16F;
+            color: #000;
+        }
+
+        .medium {
+            background: #FFC107;
+            color: #000;
+        }
+
+        .low {
+            background: #888;
+            color: #000;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .stat {
+            display: inline-block;
+            margin-right: 20px;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #888;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        .stat-value {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 14px;
+        }
+
+        a {
+            color: #E31A22;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .pill {
+            display: inline-block;
+            background: #222;
+            color: #E31A22;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        code {
+            background: #222;
+            color: #70E16F;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Monaco', monospace;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Enticeable</h1>
+        <p class="subtitle">Pre-Meeting Intelligence Briefing | March 11, 2026</p>
+    </header>
+
+    <!-- COMPANY OVERVIEW -->
+    <div class="section">
+        <h2>Company Overview</h2>
+
+        <div style="margin-bottom: 20px;">
+            <div class="stat">
+                <div class="stat-label">Founded</div>
+                <div class="stat-value">Oct 2019</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Team Size</div>
+                <div class="stat-value">10</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Location</div>
+                <div class="stat-value">London</div>
+            </div>
+        </div>
+
+        <p>B2B digital marketing consultancy specializing in <strong>email deliverability</strong>, <strong>multi-channel outbound</strong> (email, LinkedIn, SMS), and <strong>commercial consulting</strong>.</p>
+
+        <p style="margin-top: 15px;"><strong>Positioning:</strong> "Predictable demand without delivery risk" — outcome-focused, deliverability-first approach.</p>
+
+        <h3>Three Growth Paths</h3>
+
+        <div style="margin-top: 15px;">
+            <span class="pill">1. Demand Generation Partner</span>
+            <span class="pill">2. Commercial Consulting</span>
+            <span class="pill">3. Growth Operations</span>
+        </div>
+
+        <ul style="margin-top: 15px;">
+            <li><strong>Demand Generation:</strong> Multi-channel outbound, clean data, reporting tied to outcomes</li>
+            <li><strong>Commercial Consulting:</strong> Sales/marketing alignment, AI integration, reporting frameworks</li>
+            <li><strong>Growth Operations:</strong> Performance visibility, deliverability monitoring, cost insight</li>
+        </ul>
+    </div>
+
+    <!-- SENIOR TEAM -->
+    <div class="section">
+        <h2>Senior Team</h2>
+
+        <div class="team-member">
+            <h4>Nicholas Clarkin</h4>
+            <p><strong>Founder, Director & CEO</strong> | <a href="https://www.linkedin.com/in/nicholasclarkin/" target="_blank">LinkedIn</a></p>
+
+            <div class="profile">
+                <p><strong>Background:</strong></p>
+                <ul>
+                    <li>Oxford Saïd Business School</li>
+                    <li>Serial entrepreneur with exits across US/Europe/Asia</li>
+                    <li>Founded <strong>Carrington Fox</strong> (2001) — international exec recruitment for global financial institutions (London, NY, Hong Kong, Dubai, Singapore)</li>
+                    <li>Chairman of <strong>Palmarium</strong> (2007-2018) — investment support for entrepreneur-led businesses</li>
+                    <li>Current: Director at Recbid, Non-Exec at ThriveMap, Founder of Considered Career & Entrepreneur Academy UK</li>
+                </ul>
+
+                <p style="margin-top: 15px;"><strong>Psychological Profile:</strong></p>
+                <ul>
+                    <li><span class="highlight">Portfolio Thinker</span> — runs multiple ventures simultaneously (Enticeable, Recbid, ThriveMap, Entrepreneur Academy)</li>
+                    <li><span class="highlight">Exit-Oriented</span> — proven track record of building and exiting businesses internationally</li>
+                    <li><span class="highlight">Commercial Focus</span> — heritage in financial services, exec recruitment (high-stakes, outcome-driven environments)</li>
+                    <li><span class="highlight">Long-Term Developer</span> — emphasizes 10-year development plans for team members</li>
+                    <li><span class="highlight">Inclusive Leadership</span> — has written about gender diversity; ProspHER partnership for women founders</li>
+                </ul>
+
+                <p style="margin-top: 15px;"><strong>Communication Style:</strong> Direct, commercially-focused, writes about practical marketing/tech issues (DMARC, deliverability), accessible language.</p>
+            </div>
+        </div>
+
+        <div class="team-member">
+            <h4>Nathan Verrall</h4>
+            <p><strong>Commercial Director</strong> | <a href="https://www.linkedin.com/in/nathan-verrall-aa2233159/" target="_blank">LinkedIn</a></p>
+
+            <div class="profile">
+                <p><strong>Background:</strong></p>
+                <ul>
+                    <li>University of East London</li>
+                    <li>Specialist in Digital Marketing, Recruitment, Tech Services</li>
+                    <li>Posts about recruitment, talent, startups, SEO</li>
+                </ul>
+
+                <p style="margin-top: 15px;"><strong>Psychological Profile:</strong></p>
+                <ul>
+                    <li><span class="highlight">Operations-Oriented</span> — commercial director role suggests process/execution focus</li>
+                    <li><span class="highlight">Content Creator</span> — active on LinkedIn sharing insights</li>
+                    <li><span class="highlight">Growth Mindset</span> — writes about talent/startups (forward-looking)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="team-member">
+            <h4>Sildi Jasharaj</h4>
+            <p><strong>Associate Director / Client Delivery Lead</strong> | <a href="https://uk.linkedin.com/in/sildi-jasharaj-263b21158" target="_blank">LinkedIn</a></p>
+
+            <div class="profile">
+                <p><strong>Background:</strong></p>
+                <ul>
+                    <li>Ex-Deloitte financial crime consultant</li>
+                    <li>Project management, regulatory reviews, policy enhancement</li>
+                    <li>Trustee at Southend East Community Academy Trust (strategic oversight, financial planning, safeguarding)</li>
+                </ul>
+
+                <p style="margin-top: 15px;"><strong>Psychological Profile:</strong></p>
+                <ul>
+                    <li><span class="highlight">Process Expert</span> — Deloitte background = structured thinking, compliance-aware</li>
+                    <li><span class="highlight">Risk-Conscious</span> — financial crime/regulatory experience = attention to detail</li>
+                    <li><span class="highlight">Service-Oriented</span> — trustee role shows community/service commitment</li>
+                    <li><span class="highlight">Client-Facing</span> — leads client delivery (relationship management, execution)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="team-member">
+            <h4>Harry Hamling</h4>
+            <p><strong>SEO / Digital Marketing</strong></p>
+
+            <div class="profile">
+                <p><strong>Background:</strong></p>
+                <ul>
+                    <li>LinkedIn author on SEO topics</li>
+                    <li>Wrote "Search Engine Optimisation – it's not dead" and "Crisis and Opportunity: e-Marketing During Covid-19"</li>
+                </ul>
+
+                <p style="margin-top: 15px;"><strong>Psychological Profile:</strong></p>
+                <ul>
+                    <li><span class="highlight">Technical Specialist</span> — SEO focus (analytical, data-driven)</li>
+                    <li><span class="highlight">Contrarian Thinker</span> — defends SEO when others dismiss it</li>
+                    <li><span class="highlight">Opportunistic</span> — sees crises as opportunities (adaptable mindset)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- AGENTIC OPPORTUNITIES -->
+    <div class="section">
+        <h2>Agentic AI Opportunities</h2>
+        <p style="margin-bottom: 25px;">Where autonomous agents could transform Enticeable's service delivery:</p>
+
+        <div class="opportunity">
+            <h4>1. Demand Generation Automation <span class="confidence high">HIGH CONFIDENCE</span></h4>
+            <p><strong>Current State:</strong> Manual multi-channel outbound (email, LinkedIn, SMS) with deliverability monitoring</p>
+            <p><strong>Agentic Approach:</strong></p>
+            <ul>
+                <li><strong>Autonomous SDR Agents:</strong> Run 24/7 personalized outbound at scale across channels</li>
+                <li><strong>Deliverability Guardian Agent:</strong> Real-time monitoring, auto-adjustment of send patterns, domain rotation, warmup optimization</li>
+                <li><strong>Response Handler Agent:</strong> Qualify inbound responses, route to humans, book meetings</li>
+                <li><strong>A/B Testing Agent:</strong> Continuous experimentation on messaging, timing, channels</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Value Prop:</strong> 10x throughput with same deliverability quality. Enticeable delivers "predictable demand" at unprecedented scale.</p>
+            <p><strong>Tech Stack:</strong> <code>clay.com</code> + <code>smartlead.ai</code> + custom agent layer for orchestration</p>
+        </div>
+
+        <div class="opportunity">
+            <h4>2. Commercial Consulting Intelligence <span class="confidence high">HIGH CONFIDENCE</span></h4>
+            <p><strong>Current State:</strong> Manual sales/marketing alignment consulting, reporting framework setup</p>
+            <p><strong>Agentic Approach:</strong></p>
+            <ul>
+                <li><strong>Data Integration Agent:</strong> Connects client's CRM, marketing automation, sales tools — pulls unified data</li>
+                <li><strong>Insight Generation Agent:</strong> Analyzes pipeline health, attribution, conversion bottlenecks, generates weekly executive briefs</li>
+                <li><strong>Recommendation Agent:</strong> Surfaces specific actions ("increase MQL-SQL handoff time", "reallocate budget to channel X")</li>
+                <li><strong>Alignment Agent:</strong> Monitors sales/marketing handoffs, flags misalignment, suggests process fixes</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Value Prop:</strong> Turn "Commercial Consulting" into a productized service with continuous intelligence delivery. Monthly retainer → ongoing agentic insights.</p>
+            <p><strong>Tech Stack:</strong> Custom agents + <code>Zapier/Make</code> for integrations + dashboards</p>
+        </div>
+
+        <div class="opportunity">
+            <h4>3. "Pulse+" Productization <span class="confidence medium">MEDIUM CONFIDENCE</span></h4>
+            <p><strong>Current State:</strong> "Pulse+" not publicly defined (may be in development or proposed)</p>
+            <p><strong>Agentic Hypothesis:</strong></p>
+            <ul>
+                <li><strong>Performance Visibility Agent:</strong> Real-time dashboards showing marketing ROI, pipeline health, deliverability status</li>
+                <li><strong>Cost Optimization Agent:</strong> Monitors spend across tools/channels, suggests consolidation/reallocation</li>
+                <li><strong>Forecasting Agent:</strong> Predicts pipeline based on current activity, alerts when trending below goal</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Value Prop:</strong> "Pulse+" becomes the single source of truth dashboard powered by autonomous agents monitoring everything 24/7.</p>
+            <p><strong>Tech Stack:</strong> Custom dashboard + agent backend polling client systems</p>
+        </div>
+
+        <div class="opportunity">
+            <h4>4. SEO & Content Operations <span class="confidence medium">MEDIUM CONFIDENCE</span></h4>
+            <p><strong>Current State:</strong> Harry Hamling leads SEO (manual keyword research, content optimization)</p>
+            <p><strong>Agentic Approach:</strong></p>
+            <ul>
+                <li><strong>Content Research Agent:</strong> Monitors trending topics in client's industry, suggests content ideas</li>
+                <li><strong>SEO Optimization Agent:</strong> Analyzes existing content, suggests improvements (meta tags, internal links, keyword density)</li>
+                <li><strong>Backlink Prospecting Agent:</strong> Identifies link-building opportunities, drafts outreach emails</li>
+                <li><strong>Rank Monitoring Agent:</strong> Tracks keyword positions, alerts on drops, suggests recovery actions</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Value Prop:</strong> Scale SEO services without hiring more specialists. Agents handle research/monitoring, humans do creative execution.</p>
+        </div>
+
+        <div class="opportunity">
+            <h4>5. Fractional CMO Intelligence Layer <span class="confidence high">HIGH CONFIDENCE</span></h4>
+            <p><strong>Current State:</strong> Fractional CMO support for founders/teams (manual consulting)</p>
+            <p><strong>Agentic Approach:</strong></p>
+            <ul>
+                <li><strong>Marketing Audit Agent:</strong> Onboards new clients by scanning their website, GA4, ads, socials — generates comprehensive audit report in 1 hour</li>
+                <li><strong>Competitor Monitoring Agent:</strong> Tracks competitor moves (product launches, pricing changes, ad campaigns), sends weekly briefs</li>
+                <li><strong>Strategy Advisor Agent:</strong> Analyzes client's market position, suggests go-to-market shifts based on data</li>
+                <li><strong>Meeting Prep Agent:</strong> Before each CMO advisory call, pulls latest metrics, drafts agenda, highlights issues</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Value Prop:</strong> Fractional CMOs arrive at every call fully briefed. Agents do 80% of the research/prep work.</p>
+        </div>
+
+        <div class="opportunity">
+            <h4>6. ProspHER Automation <span class="confidence low">LOW CONFIDENCE</span></h4>
+            <p><strong>Current State:</strong> Free 30-min advisory calls for women founders</p>
+            <p><strong>Agentic Approach:</strong></p>
+            <ul>
+                <li><strong>Pre-Call Research Agent:</strong> Researches founder's company before call (website, LinkedIn, industry), drafts personalized insights</li>
+                <li><strong>Follow-Up Agent:</strong> Sends post-call summary, action items, recommended next steps</li>
+                <li><strong>Qualification Agent:</strong> Determines if founder is a fit for paid engagement based on call notes</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Value Prop:</strong> Scale the ProspHER program without increasing manual work. Better founder experience, higher conversion to paid.</p>
+        </div>
+    </div>
+
+    <!-- MEETING APPROACH -->
+    <div class="section">
+        <h2>Meeting Approach</h2>
+
+        <h3>What They Care About</h3>
+        <ul>
+            <li><strong>Outcomes over vanity metrics</strong> — Nicholas's heritage is exits and commercial results</li>
+            <li><strong>Deliverability/technical quality</strong> — core differentiator is "deliverability-first"</li>
+            <li><strong>Scale without risk</strong> — positioning is "predictable demand without delivery risk"</li>
+            <li><strong>Process + creative balance</strong> — team combines Deloitte process expertise with creative talent</li>
+        </ul>
+
+        <h3>Hooks for Agentic AI</h3>
+        <ul>
+            <li><strong>"10x your outbound without hiring"</strong> — agents run demand gen 24/7</li>
+            <li><strong>"Deliverability guardian that never sleeps"</strong> — autonomous monitoring/optimization</li>
+            <li><strong>"Turn consulting into a product"</strong> — Commercial Consulting becomes ongoing agentic intelligence</li>
+            <li><strong>"Your team focuses on strategy, agents handle execution"</strong> — leverage their creative/strategic talent, automate the grunt work</li>
+        </ul>
+
+        <h3>Potential Concerns</h3>
+        <ul>
+            <li><strong>Quality control:</strong> "Will agents maintain our deliverability standards?" → Show monitoring/human-in-the-loop</li>
+            <li><strong>Client trust:</strong> "Will clients accept AI-driven outreach?" → Emphasize personalization, human oversight</li>
+            <li><strong>Implementation complexity:</strong> Deloitte background means they value process → Show clear onboarding path</li>
+        </ul>
+
+        <h3>Recommended Framing</h3>
+        <p><strong>"We help marketing consultancies scale delivery without scaling headcount. Autonomous agents handle the repetitive work — data collection, monitoring, reporting, outbound execution — while your team focuses on strategy, creative, and client relationships."</strong></p>
+
+        <p style="margin-top: 15px;"><strong>Demo opportunity:</strong> Show live agent running demand gen or pulling competitive intelligence. Nicholas's exec recruitment background means he'll appreciate seeing tangible output fast.</p>
+    </div>
+
+    <!-- COMPANY CULTURE NOTES -->
+    <div class="section">
+        <h2>Culture & Values</h2>
+        <ul>
+            <li><strong>Fast, young, dynamic</strong> — team is described as energetic and nimble</li>
+            <li><strong>Commercially-driven</strong> — eyes always on real-world client success</li>
+            <li><strong>Long-term development</strong> — 10-year plans for team members (Nicholas's coaching focus)</li>
+            <li><strong>Gender diversity</strong> — Nicholas has written about this; ProspHER partnership</li>
+            <li><strong>Data + creative fusion</strong> — team split between analysts and creatives</li>
+            <li><strong>Behavioral science integration</strong> — team includes experts from startups</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>Research compiled March 11, 2026 | GeoCities version: <a href="https://enticeable-geocities.vercel.app" target="_blank">enticeable-geocities.vercel.app</a></p>
+        <p style="margin-top: 10px;">Sources: <a href="https://enticeable.net" target="_blank">enticeable.net</a>, LinkedIn profiles, web search</p>
+    </div>
+
+</div>
+
+</body>
+</html>
